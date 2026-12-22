@@ -26,7 +26,6 @@
     a:hover { text-decoration: underline; }
     .container { max-width: 960px; margin: 0 auto; padding: 2rem 1.25rem; }
 
-    /* Header / Hero */
     header {
       text-align: center;
       padding: 3rem 1rem 2.5rem;
@@ -59,7 +58,6 @@
     }
     .btn-outline:hover { background: var(--accent); color: #0b1120; }
 
-    /* Sections */
     section { margin-top: 3rem; }
     h2 {
       font-size: 1.4rem;
@@ -69,7 +67,6 @@
     }
     .about-text { color: var(--muted); font-size: 1rem; }
 
-    /* Skills */
     .skills-grid { display: flex; flex-wrap: wrap; gap: 0.6rem; }
     .skill-tag {
       background: var(--card);
@@ -80,7 +77,6 @@
       color: var(--text);
     }
 
-    /* Cards Grid */
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -107,9 +103,10 @@
       padding: 0.2rem 0.55rem;
       border-radius: 4px;
       border: 1px solid #1e293b;
+      display: inline-block;
+      margin-bottom: 0.75rem;
     }
 
-    /* Footer */
     footer {
       margin-top: 4rem;
       padding-top: 1.5rem;
@@ -233,7 +230,8 @@
             <p>Covered Python variables, functions, slicing, loops, file I/O, modules, and security log parsing.</p>
           </div>
           <div>
-            <a class="btn btn-outline" href="https://cyberium.academy" target="_blank" rel="noopener">Verify Credential (0B496FF6) →</a>
+            <span class="tech">ID: 0B496FF6</span><br />
+            <a class="btn btn-outline" href="cert-xe105-python.pdf" target="_blank" rel="noopener">View Certificate →</a>
           </div>
         </div>
 
@@ -244,7 +242,8 @@
             <p>Covered Linux commands, text manipulation, permissions, network services, and Bash scripting.</p>
           </div>
           <div>
-            <a class="btn btn-outline" href="https://cyberium.academy" target="_blank" rel="noopener">Verify Credential (50205B15) →</a>
+            <span class="tech">ID: 50205B15</span><br />
+            <a class="btn btn-outline" href="cert-xe103-linux.pdf" target="_blank" rel="noopener">View Certificate →</a>
           </div>
         </div>
 
@@ -255,7 +254,8 @@
             <p>Covered IP addressing, OSI model, network traffic, hashing/encoding, CMD, and OSINT.</p>
           </div>
           <div>
-            <span class="tech">Credential ID: D052D504</span>
+            <span class="tech">ID: D052D504</span><br />
+            <a class="btn btn-outline" href="cert-xe101-cyber.pdf" target="_blank" rel="noopener">View Certificate →</a>
           </div>
         </div>
 
@@ -265,8 +265,3 @@
   </div>
 
   <footer>
-    <p>© 2026 Pierre Bryan Iradutunga • Hosted on GitHub Pages</p>
-  </footer>
-
-</body>
-</html>
